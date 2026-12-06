@@ -15,7 +15,18 @@ print(7 % 3, -7 % 3)
 
 print(divmod(17, 5)) 
 
-# 2 4 (banker's rounding) import math
+# 2 4 (banker's rounding) 
 print(round(2.5), round(3.5))
 
+# True
+import math
 
+print(math.isclose(0.1 + 0.2, 0.3)) 
+
+ # 6 9
+
+print(math.gcd(12, 18), math.isqrt(99)) 
+
+# common sentinel in algorithms
+
+INF = float("inf") 
