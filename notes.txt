@@ -1,0 +1,10 @@
+Chapter 1: Python Setup and Core Syntax
+1.1 Installing and Running Python
+Use Python 3.12 or newer. Check with python3 --version. Create an isolated environment per
+project:
+python3 -m venv .venv
+source .venv/bin/activate # Windows: .venv\Scripts\activate
+pip install pytest mypy ruff
+python script.py # run a file
+python # interactive REPL
+Recommended tools: VS Code or PyCharm, ruff (lint and format), mypy (type checking), pytest (tests).
